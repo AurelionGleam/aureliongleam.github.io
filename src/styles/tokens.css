@@ -1,0 +1,118 @@
+:root {
+  color-scheme: light;
+
+  /* Material 3 color roles — custom "Honey Gold" scheme */
+  --md-sys-color-primary: #7a5600;
+  --md-sys-color-on-primary: #ffffff;
+  --md-sys-color-primary-container: #ffdea6;
+  --md-sys-color-on-primary-container: #271900;
+  --md-sys-color-secondary: #006b5f;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #9ff2e3;
+  --md-sys-color-on-secondary-container: #00201c;
+  --md-sys-color-tertiary: #9b3f65;
+  --md-sys-color-on-tertiary: #ffffff;
+  --md-sys-color-tertiary-container: #ffd8e5;
+  --md-sys-color-on-tertiary-container: #3f0021;
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+  --md-sys-color-surface: #fff8f0;
+  --md-sys-color-on-surface: #211a12;
+  --md-sys-color-surface-variant: #f0e0ca;
+  --md-sys-color-on-surface-variant: #504538;
+  --md-sys-color-surface-container-lowest: #ffffff;
+  --md-sys-color-surface-container-low: #fcf4e8;
+  --md-sys-color-surface-container: #f7eee2;
+  --md-sys-color-surface-container-high: #f1e8dc;
+  --md-sys-color-surface-container-highest: #ebe2d6;
+  --md-sys-color-outline: #7c6e60;
+  --md-sys-color-outline-variant: #d5c4ae;
+  --md-sys-color-inverse-surface: #362f27;
+  --md-sys-color-inverse-on-surface: #fbefe1;
+  --md-sys-color-inverse-primary: #ffb951;
+  --md-sys-color-scrim: #000000;
+
+  /* Type */
+  --font-sans:
+    'Roboto Flex Variable', 'Noto Sans SC Variable', 'PingFang SC', 'Microsoft YaHei',
+    sans-serif;
+  --font-display:
+    'Noto Serif SC Variable', 'Songti SC', 'Noto Sans SC Variable', 'Microsoft YaHei',
+    serif;
+
+  /* Shape */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 28px;
+  --radius-xxl: 36px;
+  --radius-xxxl: 48px;
+  --radius-full: 999px;
+
+  /* Layout */
+  --header-height: 72px;
+  --container-max: 1240px;
+  --gutter: clamp(16px, 4vw, 32px);
+  --section-space: clamp(88px, 10vw, 144px);
+
+  /* Motion */
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasized-out: cubic-bezier(0.05, 0.7, 0.1, 1);
+
+  /* Accent & elevation */
+  --accent-gradient: linear-gradient(112deg, #7a5600 0%, #9c4c2a 45%, #a3335b 100%);
+  --shadow-1:
+    0 1px 2px rgba(42, 29, 10, 0.1), 0 2px 8px rgba(42, 29, 10, 0.05);
+  --shadow-2:
+    0 4px 12px rgba(42, 29, 10, 0.1), 0 8px 24px rgba(42, 29, 10, 0.06);
+  --shadow-3:
+    0 12px 32px rgba(20, 14, 6, 0.2), 0 24px 64px rgba(20, 14, 6, 0.12);
+  --noise-opacity: 0.045;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #ffb951;
+  --md-sys-color-on-primary: #422c00;
+  --md-sys-color-primary-container: #5f4200;
+  --md-sys-color-on-primary-container: #ffdea6;
+  --md-sys-color-secondary: #83d5c7;
+  --md-sys-color-on-secondary: #003731;
+  --md-sys-color-secondary-container: #005046;
+  --md-sys-color-on-secondary-container: #9ff2e3;
+  --md-sys-color-tertiary: #ffb1cd;
+  --md-sys-color-on-tertiary: #5e1136;
+  --md-sys-color-tertiary-container: #7d294d;
+  --md-sys-color-on-tertiary-container: #ffd8e5;
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+  --md-sys-color-surface: #17130d;
+  --md-sys-color-on-surface: #ede0d1;
+  --md-sys-color-surface-variant: #504538;
+  --md-sys-color-on-surface-variant: #d5c4ae;
+  --md-sys-color-surface-container-lowest: #110d08;
+  --md-sys-color-surface-container-low: #1f1a13;
+  --md-sys-color-surface-container: #241e17;
+  --md-sys-color-surface-container-high: #2e2820;
+  --md-sys-color-surface-container-highest: #3a332a;
+  --md-sys-color-outline: #9e8f80;
+  --md-sys-color-outline-variant: #504538;
+  --md-sys-color-inverse-surface: #ede0d1;
+  --md-sys-color-inverse-on-surface: #362f27;
+  --md-sys-color-inverse-primary: #7a5600;
+
+  --accent-gradient: linear-gradient(112deg, #ffe0a0 0%, #ffb951 45%, #ff9ab8 100%);
+  --shadow-1:
+    0 1px 2px rgba(0, 0, 0, 0.28), 0 2px 10px rgba(0, 0, 0, 0.16);
+  --shadow-2:
+    0 6px 16px rgba(0, 0, 0, 0.28), 0 12px 32px rgba(0, 0, 0, 0.18);
+  --shadow-3:
+    0 14px 36px rgba(0, 0, 0, 0.4), 0 30px 80px rgba(0, 0, 0, 0.28);
+  --noise-opacity: 0.055;
+}
